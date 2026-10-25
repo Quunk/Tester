@@ -2,7 +2,7 @@ import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.CsvSource;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
-public class VipTierCalculatorTest_PhanHoach {
+public class VipTierCalculatorTest_EP {
 
     @ParameterizedTest(name = "TC {index}: spending={0}, visitCount={1}, reviewPoints={2} => expectedTier={3}")
     @CsvSource({

@@ -2,7 +2,7 @@ import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.CsvSource;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
-public class BonusCalculatorTest_BQD {
+public class BonusCalculatorTest_DT {
 
     @ParameterizedTest(name = "TID {index}: exp={0}, kpi={1} => Expected Output={2}")
     @CsvSource({

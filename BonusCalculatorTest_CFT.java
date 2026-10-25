@@ -15,7 +15,8 @@ public class BonusCalculatorTest_CFT {
             "7,  150,  -1",   // T_id 4
             "2,   25,   0",   // T_id 5
             "5,   50,  0",   // T_id 6
-            "3,  60,  0",   // T_id 7
+            "2,  60,  0",   // T_id 7
+            "11, 60,  50",
             "11,  85, 100"    // T_id 8
     })
     void testCalculateBonusRate(int exp, int kpi, int expectedBonus) {

@@ -3,7 +3,7 @@ public class VipTierCalculator {
     public static int calculateVipTier(float spending, int visitCount, int reviewPoints) {
         // [LỖI 1 - Boundary Fault]: Sửa 'spending > 200' thành 'spending >= 200' (Làm sai ranh giới chi tiêu hợp lệ)
         // [LỖI 2 - COR]: Sửa toán tử '||' giữa visitCount và reviewPoints thành '&&'
-        if (spending < 1 || spending >= 200 || visitCount < 1 || visitCount > 50 || reviewPoints < 1 && reviewPoints > 100) {
+        if (spending < 1 || spending >= 200 || visitCount < 1 || visitCount > 50 && reviewPoints < 1 || reviewPoints > 100) {
             return -1;
         }
 
